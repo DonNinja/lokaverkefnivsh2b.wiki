@@ -12,3 +12,7 @@ hlutverka skipti
 phpmyadmin table hönnun
 
 sign inn virkni session
+
+------Lýsing------
+
+Við ætlum að gera verkefni um vefverslun á blómabúð og leyfa kúnnum að skrá sig inn og panta sér blóm, það á líka að geta skoðað blómin og fengið betri lýsingu á þeim ef hann smellur á mynd af þeim.

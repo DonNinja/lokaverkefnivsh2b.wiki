@@ -1,0 +1,1 @@
+Skrá hér ef unnið er heima og skrá líka dagsetninguna.
